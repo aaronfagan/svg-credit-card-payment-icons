@@ -96,6 +96,7 @@ import logoPaypal from '../logo/paypal.svg';
 import logoUnionpay from '../logo/unionpay.svg';
 import logoVisa from '../logo/visa.svg';
 import logoVisaElectron from '../logo/visa-electron.svg';
+import logoVisaDebit from '../logo/visa-debit.svg';
 
 import logoBorderAlipay from '../logo-border/alipay.svg';
 import logoBorderAmex from '../logo-border/amex.svg';
@@ -219,6 +220,7 @@ const availableIcons = {
     "unionpay": logoUnionpay,
     "visa": logoVisa,
     "visa-electron": logoVisaElectron,
+    "visa-debit": logoVisaDebit,
   },
   'logo-border': {
     "alipay": logoBorderAlipay,

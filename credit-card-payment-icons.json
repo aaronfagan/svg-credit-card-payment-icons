@@ -134,6 +134,10 @@
     "logo": "logo/visa-electron.svg"
   },
   {
+    "name": "visa-debit",
+    "logo": "logo/visa-debit.svg"
+  },
+  {
     "name": "generic-card",
     "flat": "flat/generic.svg",
     "flat_rounded": "flat-rounded/generic.svg",
