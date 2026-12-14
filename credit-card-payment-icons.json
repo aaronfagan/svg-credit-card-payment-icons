@@ -130,6 +130,10 @@
     "mono_outline": "mono-outline/visa.svg"
   },
   {
+    "name": "visa-electron",
+    "logo": "logo/visa-electron.svg"
+  },
+  {
     "name": "generic-card",
     "flat": "flat/generic.svg",
     "flat_rounded": "flat-rounded/generic.svg",

@@ -176,6 +176,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('logo').has('paypal'));
         assert.isTrue(cc.icons('logo').has('unionpay'));
         assert.isTrue(cc.icons('logo').has('visa'));
+        assert.isTrue(cc.icons('logo').has('visa-electron'));
       });
 
       it('should not include extra logo icons', function () {
