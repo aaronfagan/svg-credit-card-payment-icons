@@ -140,7 +140,12 @@
   },
   {
     "name": "visa-electron",
-    "logo": "logo/visa-electron.svg"
+    "flat": "flat/visa-electron.svg",
+    "flat_rounded": "flat-rounded/visa-electron.svg",
+    "logo": "logo/visa-electron.svg",
+    "logo_border": "logo-border/visa-electron.svg",
+    "mono": "mono/visa-electron.svg",
+    "mono_outline": "mono-outline/visa-electron.svg"
   },
   {
     "name": "visa-debit",
