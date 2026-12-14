@@ -18,6 +18,15 @@
     "mono_outline": "mono-outline/amex.svg"
   },
   {
+    "name": "carte-bleue",
+    "flat": "flat/carte-bleue.svg",
+    "flat_rounded": "flat-rounded/carte-bleue.svg",
+    "logo": "logo/carte-bleue.svg",
+    "logo_border": "logo-border/carte-bleue.svg",
+    "mono": "mono/carte-bleue.svg",
+    "mono_outline": "mono-outline/carte-bleue.svg"
+  },
+  {
     "name": "diners",
     "flat": "flat/diners.svg",
     "flat_rounded": "flat-rounded/diners.svg",
@@ -90,6 +99,15 @@
     "mono_outline": "mono-outline/mastercard.svg"
   },
   {
+    "name": "mastercard-debit",
+    "flat": "flat/mastercard-debit.svg",
+    "flat_rounded": "flat-rounded/mastercard-debit.svg",
+    "logo": "logo/mastercard-debit.svg",
+    "logo_border": "logo-border/mastercard-debit.svg",
+    "mono": "mono/mastercard-debit.svg",
+    "mono_outline": "mono-outline/mastercard-debit.svg"
+  },
+  {
     "name": "mir",
     "flat": "flat/mir.svg",
     "flat_rounded": "flat-rounded/mir.svg",
@@ -124,6 +142,24 @@
     "logo_border": "logo-border/visa.svg",
     "mono": "mono/visa.svg",
     "mono_outline": "mono-outline/visa.svg"
+  },
+  {
+    "name": "visa-electron",
+    "flat": "flat/visa-electron.svg",
+    "flat_rounded": "flat-rounded/visa-electron.svg",
+    "logo": "logo/visa-electron.svg",
+    "logo_border": "logo-border/visa-electron.svg",
+    "mono": "mono/visa-electron.svg",
+    "mono_outline": "mono-outline/visa-electron.svg"
+  },
+  {
+    "name": "visa-debit",
+    "flat": "flat/visa-debit.svg",
+    "flat_rounded": "flat-rounded/visa-debit.svg",
+    "logo": "logo/visa-debit.svg",
+    "logo_border": "logo-border/visa-debit.svg",
+    "mono": "mono/visa-debit.svg",
+    "mono_outline": "mono-outline/visa-debit.svg"
   },
   {
     "name": "generic-card",

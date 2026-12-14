@@ -40,6 +40,7 @@ describe('credit card icons', function () {
       it('should return available flat icons', function () {
         assert.isTrue(cc.icons('flat').has('alipay'));
         assert.isTrue(cc.icons('flat').has('amex'));
+        assert.isTrue(cc.icons('flat').has('carte-bleue'));
         assert.isTrue(cc.icons('flat').has('code-front'));
         assert.isTrue(cc.icons('flat').has('code'));
         assert.isTrue(cc.icons('flat').has('diners'));
@@ -51,10 +52,13 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('flat').has('jcb'));
         assert.isTrue(cc.icons('flat').has('maestro'));
         assert.isTrue(cc.icons('flat').has('mastercard'));
+        assert.isTrue(cc.icons('flat').has('mastercard-debit'));
         assert.isTrue(cc.icons('flat').has('mir'));
         assert.isTrue(cc.icons('flat').has('paypal'));
         assert.isTrue(cc.icons('flat').has('unionpay'));
         assert.isTrue(cc.icons('flat').has('visa'));
+        assert.isTrue(cc.icons('flat').has('visa-electron'));
+        assert.isTrue(cc.icons('flat').has('visa-debit'));
       });
 
       it('should not include extra flat icons', function () {
@@ -70,6 +74,7 @@ describe('credit card icons', function () {
       it('should return available flat-rounded icons', function () {
         assert.isTrue(cc.icons('flat-rounded').has('alipay'));
         assert.isTrue(cc.icons('flat-rounded').has('amex'));
+        assert.isTrue(cc.icons('flat-rounded').has('carte-bleue'));
         assert.isTrue(cc.icons('flat-rounded').has('code-front'));
         assert.isTrue(cc.icons('flat-rounded').has('code'));
         assert.isTrue(cc.icons('flat-rounded').has('diners'));
@@ -81,10 +86,13 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('flat-rounded').has('jcb'));
         assert.isTrue(cc.icons('flat-rounded').has('maestro'));
         assert.isTrue(cc.icons('flat-rounded').has('mastercard'));
+        assert.isTrue(cc.icons('flat-rounded').has('mastercard-debit'));
         assert.isTrue(cc.icons('flat-rounded').has('mir'));
         assert.isTrue(cc.icons('flat-rounded').has('paypal'));
         assert.isTrue(cc.icons('flat-rounded').has('unionpay'));
         assert.isTrue(cc.icons('flat-rounded').has('visa'));
+        assert.isTrue(cc.icons('flat-rounded').has('visa-electron'));
+        assert.isTrue(cc.icons('flat-rounded').has('visa-debit'));
       });
 
       it('should not include extra flat-rounded icons', function () {
@@ -100,6 +108,7 @@ describe('credit card icons', function () {
       it('should return available mono icons', function () {
         assert.isTrue(cc.icons('mono').has('alipay'));
         assert.isTrue(cc.icons('mono').has('amex'));
+        assert.isTrue(cc.icons('mono').has('carte-bleue'));
         assert.isTrue(cc.icons('mono').has('code-front'));
         assert.isTrue(cc.icons('mono').has('code'));
         assert.isTrue(cc.icons('mono').has('diners'));
@@ -111,10 +120,13 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('mono').has('jcb'));
         assert.isTrue(cc.icons('mono').has('maestro'));
         assert.isTrue(cc.icons('mono').has('mastercard'));
+        assert.isTrue(cc.icons('mono').has('mastercard-debit'));
         assert.isTrue(cc.icons('mono').has('mir'));
         assert.isTrue(cc.icons('mono').has('paypal'));
         assert.isTrue(cc.icons('mono').has('unionpay'));
         assert.isTrue(cc.icons('mono').has('visa'));
+        assert.isTrue(cc.icons('mono').has('visa-electron'));
+        assert.isTrue(cc.icons('mono').has('visa-debit'));
       });
 
       it('should not include extra mono icons', function () {
@@ -130,6 +142,7 @@ describe('credit card icons', function () {
       it('should return available mono-outline icons', function () {
         assert.isTrue(cc.icons('mono-outline').has('alipay'));
         assert.isTrue(cc.icons('mono-outline').has('amex'));
+        assert.isTrue(cc.icons('mono-outline').has('carte-bleue'));
         assert.isTrue(cc.icons('mono-outline').has('code-front'));
         assert.isTrue(cc.icons('mono-outline').has('code'));
         assert.isTrue(cc.icons('mono-outline').has('diners'));
@@ -141,10 +154,13 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('mono-outline').has('jcb'));
         assert.isTrue(cc.icons('mono-outline').has('maestro'));
         assert.isTrue(cc.icons('mono-outline').has('mastercard'));
+        assert.isTrue(cc.icons('mono-outline').has('mastercard-debit'));
         assert.isTrue(cc.icons('mono-outline').has('mir'));
         assert.isTrue(cc.icons('mono-outline').has('paypal'));
         assert.isTrue(cc.icons('mono-outline').has('unionpay'));
         assert.isTrue(cc.icons('mono-outline').has('visa'));
+        assert.isTrue(cc.icons('mono-outline').has('visa-electron'));
+        assert.isTrue(cc.icons('mono-outline').has('visa-debit'));
       });
 
       it('should not include extra mono-outline icons', function () {
@@ -160,6 +176,7 @@ describe('credit card icons', function () {
       it('should return available logo icons', function () {
         assert.isTrue(cc.icons('logo').has('alipay'));
         assert.isTrue(cc.icons('logo').has('amex'));
+        assert.isTrue(cc.icons('logo').has('carte-bleue'));
         assert.isTrue(cc.icons('logo').has('code-front'));
         assert.isTrue(cc.icons('logo').has('code'));
         assert.isTrue(cc.icons('logo').has('diners'));
@@ -171,10 +188,13 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('logo').has('jcb'));
         assert.isTrue(cc.icons('logo').has('maestro'));
         assert.isTrue(cc.icons('logo').has('mastercard'));
+        assert.isTrue(cc.icons('logo').has('mastercard-debit'));
         assert.isTrue(cc.icons('logo').has('mir'));
         assert.isTrue(cc.icons('logo').has('paypal'));
         assert.isTrue(cc.icons('logo').has('unionpay'));
         assert.isTrue(cc.icons('logo').has('visa'));
+        assert.isTrue(cc.icons('logo').has('visa-electron'));
+        assert.isTrue(cc.icons('logo').has('visa-debit'));
       });
 
       it('should not include extra logo icons', function () {
@@ -190,6 +210,7 @@ describe('credit card icons', function () {
       it('should return available logo-border icons', function () {
         assert.isTrue(cc.icons('logo-border').has('alipay'));
         assert.isTrue(cc.icons('logo-border').has('amex'));
+        assert.isTrue(cc.icons('logo-border').has('carte-bleue'));
         assert.isTrue(cc.icons('logo-border').has('code-front'));
         assert.isTrue(cc.icons('logo-border').has('code'));
         assert.isTrue(cc.icons('logo-border').has('diners'));
@@ -201,10 +222,13 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('logo-border').has('jcb'));
         assert.isTrue(cc.icons('logo-border').has('maestro'));
         assert.isTrue(cc.icons('logo-border').has('mastercard'));
+        assert.isTrue(cc.icons('logo-border').has('mastercard-debit'));
         assert.isTrue(cc.icons('logo-border').has('mir'));
         assert.isTrue(cc.icons('logo-border').has('paypal'));
         assert.isTrue(cc.icons('logo-border').has('unionpay'));
         assert.isTrue(cc.icons('logo-border').has('visa'));
+        assert.isTrue(cc.icons('logo-border').has('visa-electron'));
+        assert.isTrue(cc.icons('logo-border').has('visa-debit'));
       });
 
       it('should not include extra logo-border icons', function () {
