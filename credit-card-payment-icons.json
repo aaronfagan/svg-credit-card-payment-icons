@@ -18,6 +18,10 @@
     "mono_outline": "mono-outline/amex.svg"
   },
   {
+    "name": "carte-bleue",
+    "flat": "flat/carte-bleue.svg"
+  },
+  {
     "name": "diners",
     "flat": "flat/diners.svg",
     "flat_rounded": "flat-rounded/diners.svg",

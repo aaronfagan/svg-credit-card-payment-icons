@@ -40,6 +40,7 @@ describe('credit card icons', function () {
       it('should return available flat icons', function () {
         assert.isTrue(cc.icons('flat').has('alipay'));
         assert.isTrue(cc.icons('flat').has('amex'));
+        assert.isTrue(cc.icons('flat').has('carte-bleue'));
         assert.isTrue(cc.icons('flat').has('code-front'));
         assert.isTrue(cc.icons('flat').has('code'));
         assert.isTrue(cc.icons('flat').has('diners'));

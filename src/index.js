@@ -7,6 +7,7 @@
 
 import flatAlipay from '../flat/alipay.svg';
 import flatAmex from '../flat/amex.svg';
+import flatCarteBleue from '../flat/carte-bleue.svg';
 import flatCodeFront from '../flat/code-front.svg';
 import flatCode from '../flat/code.svg';
 import flatDiners from '../flat/diners.svg';
@@ -124,6 +125,7 @@ const availableIcons = {
   'flat': {
     'alipay': flatAlipay,
     'amex': flatAmex,
+    'carte-bleue': flatCarteBleue,
     'code-front': flatCodeFront,
     'code': flatCode,
     'diners': flatDiners,

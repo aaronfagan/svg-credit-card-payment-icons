@@ -1,0 +1,27 @@
+<svg version="1.1" x="0" y="0" viewBox="0 0 345 230" xml:space="preserve" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+	<defs>
+		<linearGradient id="cb-background" x1="0%" y1="32%" x2="100%" y2="68%">
+			<stop offset="0%" style="stop-color:#2b307a;stop-opacity:1"></stop>
+      <stop offset="15%" style="stop-color:#094c99;stop-opacity:1"></stop>
+      <stop offset="30%" style="stop-color:#1972b6;stop-opacity:1"></stop>
+      <stop offset="50%" style="stop-color:#c7b8c8;stop-opacity:1"></stop>
+      <stop offset="70%" style="stop-color:#d16761;stop-opacity:1"></stop>
+      <stop offset="85%" style="stop-color:#d32724;stop-opacity:1"></stop>
+      <stop offset="100%" style="stop-color:#cc191b;stop-opacity:1"></stop>
+    </linearGradient>
+    <filter style="color-interpolation-filters:sRGB" id="radg-filter01" x="-.839" y="-.855" width="2.679" height="2.709">
+      <feGaussianBlur stdDeviation="14.195"></feGaussianBlur>
+    </filter>
+  </defs>
+  <g>
+    <path d="M0 0h345v230H0Z" style="fill:url(#cb-background)"></path>
+    <ellipse style="opacity:1;mix-blend-mode:normal;fill:#fff;filter:url(#radg-filter01)" id="radg01" cx="106.65" cy="225.069" rx="20.595" ry="20.227" transform="matrix(2.1161 0 0 1.80829 -109.011 -154.798)"></ellipse>
+    <use x="0" y="0" xlink:href="#radg01" transform="translate(97.19 -263.277)"></use>
+  </g>
+  <g>
+		<path fill="#fff" d="M289.9 85.4c0-3.3-.6-6.6-1.9-9.8-1.2-3-3-5.7-5.4-8.1-2.6-2.6-5.5-4.4-8.7-5.4-3.1-1-7.4-1.5-12.9-1.5h-72.8v49.8H261c5.4 0 9.7-.5 12.9-1.5 3.2-1 6-2.8 8.7-5.4 2.4-2.4 4.2-5 5.4-8.1 1.3-3.4 1.9-6.7 1.9-10"></path>
+		<path fill="#fff" d="M289.9 146.2c0-3.3-.6-6.6-1.9-9.8-1.2-3-3-5.7-5.4-8.1-2.6-2.6-5.5-4.4-8.7-5.4-3.1-1-7.4-1.5-12.9-1.5h-72.8V171H261c5.4 0 9.7-.5 12.9-1.5 3.2-1 6-2.8 8.7-5.4 2.4-2.4 4.2-5 5.4-8.1 1.3-3.2 1.9-6.5 1.9-9.8"></path>
+		<path fill="#fff" d="M178 110.2c-2.4-32.3-25.4-53-61.3-53-37.8 0-61.6 23.1-61.6 58.5 0 36.6 24.7 58.6 61.6 58.6 36.1 0 59-20.8 61.3-53h-62.1v-11H178Z"></path>
+		<path fill="#fff" d="M312.1 208.8c-1.2 1.2-2.6 1.8-4.2 1.8-1.7 0-3.1-.6-4.2-1.8-1.2-1.2-1.7-2.6-1.7-4.2s.6-3 1.7-4.2c1.2-1.2 2.6-1.7 4.2-1.7 1.7 0 3.1.6 4.2 1.7 1.2 1.2 1.7 2.6 1.7 4.2.1 1.7-.5 3.1-1.7 4.2zm-7.8-7.8c-1 1-1.5 2.2-1.5 3.6s.5 2.6 1.5 3.7c1 1 2.2 1.5 3.6 1.5s2.6-.5 3.6-1.5 1.5-2.2 1.5-3.7c0-1.4-.5-2.6-1.5-3.6s-2.2-1.5-3.6-1.5-2.6.5-3.6 1.5zm3.5.3c.8 0 1.4.1 1.8.2.7.3 1 .8 1 1.7 0 .6-.2 1-.6 1.3-.2.1-.5.3-.9.3.5.1.9.3 1.1.6.2.3.4.7.4 1v1c0 .2 0 .3.1.3v.1h-1.1v-.8c0-.8-.2-1.3-.6-1.5-.2-.1-.7-.2-1.3-.2h-.9v2.6h-1.2v-6.5h2.2zm1.3 1.1c-.3-.2-.8-.2-1.4-.2h-1v2.4h1c.5 0 .9 0 1.1-.1.5-.2.7-.5.7-1 0-.7-.2-1-.4-1.1z"></path>
+  </g>
+</svg>
