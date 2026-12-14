@@ -19,6 +19,7 @@ import flatHiper from '../flat/hiper.svg';
 import flatJcb from '../flat/jcb.svg';
 import flatMaestro from '../flat/maestro.svg';
 import flatMastercard from '../flat/mastercard.svg';
+import flatMastercardDebit from '../flat/mastercard-debit.svg';
 import flatMir from '../flat/mir.svg';
 import flatPaypal from '../flat/paypal.svg';
 import flatUnionpay from '../flat/unionpay.svg';
@@ -40,6 +41,7 @@ import flatRoundedHiper from '../flat-rounded/hiper.svg';
 import flatRoundedJcb from '../flat-rounded/jcb.svg';
 import flatRoundedMaestro from '../flat-rounded/maestro.svg';
 import flatRoundedMastercard from '../flat-rounded/mastercard.svg';
+import flatRoundedMastercardDebit from '../flat-rounded/mastercard-debit.svg';
 import flatRoundedMir from '../flat-rounded/mir.svg';
 import flatRoundedPaypal from '../flat-rounded/paypal.svg';
 import flatRoundedUnionpay from '../flat-rounded/unionpay.svg';
@@ -61,6 +63,7 @@ import monoHiper from '../mono/hiper.svg';
 import monoJcb from '../mono/jcb.svg';
 import monoMaestro from '../mono/maestro.svg';
 import monoMastercard from '../mono/mastercard.svg';
+import monoMastercardDebit from '../mono/mastercard-debit.svg';
 import monoMir from '../mono/mir.svg';
 import monoPaypal from '../mono/paypal.svg';
 import monoUnionpay from '../mono/unionpay.svg';
@@ -82,6 +85,7 @@ import monoOutlineHiper from '../mono-outline/hiper.svg';
 import monoOutlineJcb from '../mono-outline/jcb.svg';
 import monoOutlineMaestro from '../mono-outline/maestro.svg';
 import monoOutlineMastercard from '../mono-outline/mastercard.svg';
+import monoOutlineMastercardDebit from '../mono-outline/mastercard-debit.svg';
 import monoOutlineMir from '../mono-outline/mir.svg';
 import monoOutlinePaypal from '../mono-outline/paypal.svg';
 import monoOutlineUnionpay from '../mono-outline/unionpay.svg';
@@ -125,6 +129,7 @@ import logoBorderHiper from '../logo-border/hiper.svg';
 import logoBorderJcb from '../logo-border/jcb.svg';
 import logoBorderMaestro from '../logo-border/maestro.svg';
 import logoBorderMastercard from '../logo-border/mastercard.svg';
+import logoBorderMastercardDebit from '../logo-border/mastercard-debit.svg';
 import logoBorderMir from '../logo-border/mir.svg';
 import logoBorderPaypal from '../logo-border/paypal.svg';
 import logoBorderUnionpay from '../logo-border/unionpay.svg';
@@ -155,6 +160,7 @@ const availableIcons = {
     'jcb': flatJcb,
     'maestro': flatMaestro,
     'mastercard': flatMastercard,
+    'mastercard-debit': flatMastercardDebit,
     'mir': flatMir,
     'paypal': flatPaypal,
     'unionpay': flatUnionpay,
@@ -177,6 +183,7 @@ const availableIcons = {
     'jcb': flatRoundedJcb,
     'maestro': flatRoundedMaestro,
     'mastercard': flatRoundedMastercard,
+    'mastercard-debit': flatRoundedMastercardDebit,
     'mir': flatRoundedMir,
     'paypal': flatRoundedPaypal,
     'unionpay': flatRoundedUnionpay,
@@ -199,6 +206,7 @@ const availableIcons = {
     'jcb': monoJcb,
     'maestro': monoMaestro,
     'mastercard': monoMastercard,
+    'mastercard-debit': monoMastercardDebit,
     'mir': monoMir,
     'paypal': monoPaypal,
     'unionpay': monoUnionpay,
@@ -221,6 +229,7 @@ const availableIcons = {
     "jcb": monoOutlineJcb,
     "maestro": monoOutlineMaestro,
     "mastercard": monoOutlineMastercard,
+    "mastercard-debit": monoOutlineMastercardDebit,
     "mir": monoOutlineMir,
     "paypal": monoOutlinePaypal,
     "unionpay": monoOutlineUnionpay,
@@ -266,6 +275,7 @@ const availableIcons = {
     "jcb": logoBorderJcb,
     "maestro": logoBorderMaestro,
     "mastercard": logoBorderMastercard,
+    "mastercard-debit": logoBorderMastercardDebit,
     "mir": logoBorderMir,
     "paypal": logoBorderPaypal,
     "unionpay": logoBorderUnionpay,

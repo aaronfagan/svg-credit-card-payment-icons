@@ -52,6 +52,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('flat').has('jcb'));
         assert.isTrue(cc.icons('flat').has('maestro'));
         assert.isTrue(cc.icons('flat').has('mastercard'));
+        assert.isTrue(cc.icons('flat').has('mastercard-debit'));
         assert.isTrue(cc.icons('flat').has('mir'));
         assert.isTrue(cc.icons('flat').has('paypal'));
         assert.isTrue(cc.icons('flat').has('unionpay'));
@@ -85,6 +86,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('flat-rounded').has('jcb'));
         assert.isTrue(cc.icons('flat-rounded').has('maestro'));
         assert.isTrue(cc.icons('flat-rounded').has('mastercard'));
+        assert.isTrue(cc.icons('flat-rounded').has('mastercard-debit'));
         assert.isTrue(cc.icons('flat-rounded').has('mir'));
         assert.isTrue(cc.icons('flat-rounded').has('paypal'));
         assert.isTrue(cc.icons('flat-rounded').has('unionpay'));
@@ -118,6 +120,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('mono').has('jcb'));
         assert.isTrue(cc.icons('mono').has('maestro'));
         assert.isTrue(cc.icons('mono').has('mastercard'));
+        assert.isTrue(cc.icons('mono').has('mastercard-debit'));
         assert.isTrue(cc.icons('mono').has('mir'));
         assert.isTrue(cc.icons('mono').has('paypal'));
         assert.isTrue(cc.icons('mono').has('unionpay'));
@@ -151,6 +154,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('mono-outline').has('jcb'));
         assert.isTrue(cc.icons('mono-outline').has('maestro'));
         assert.isTrue(cc.icons('mono-outline').has('mastercard'));
+        assert.isTrue(cc.icons('mono-outline').has('mastercard-debit'));
         assert.isTrue(cc.icons('mono-outline').has('mir'));
         assert.isTrue(cc.icons('mono-outline').has('paypal'));
         assert.isTrue(cc.icons('mono-outline').has('unionpay'));
@@ -218,6 +222,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('logo-border').has('jcb'));
         assert.isTrue(cc.icons('logo-border').has('maestro'));
         assert.isTrue(cc.icons('logo-border').has('mastercard'));
+        assert.isTrue(cc.icons('logo-border').has('mastercard-debit'));
         assert.isTrue(cc.icons('logo-border').has('mir'));
         assert.isTrue(cc.icons('logo-border').has('paypal'));
         assert.isTrue(cc.icons('logo-border').has('unionpay'));

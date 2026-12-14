@@ -100,7 +100,12 @@
   },
   {
     "name": "mastercard-debit",
-    "logo": "logo/mastercard-debit.svg"
+    "flat": "flat/mastercard-debit.svg",
+    "flat_rounded": "flat-rounded/mastercard-debit.svg",
+    "logo": "logo/mastercard-debit.svg",
+    "logo_border": "logo-border/mastercard-debit.svg",
+    "mono": "mono/mastercard-debit.svg",
+    "mono_outline": "mono-outline/mastercard-debit.svg"
   },
   {
     "name": "mir",
