@@ -24,6 +24,7 @@ import flatPaypal from '../flat/paypal.svg';
 import flatUnionpay from '../flat/unionpay.svg';
 import flatVisa from '../flat/visa.svg';
 import flatVisaElectron from '../flat/visa-electron.svg';
+import flatVisaDebit from '../flat/visa-debit.svg';
 
 import flatRoundedAlipay from '../flat-rounded/alipay.svg';
 import flatRoundedAmex from '../flat-rounded/amex.svg';
@@ -44,6 +45,7 @@ import flatRoundedPaypal from '../flat-rounded/paypal.svg';
 import flatRoundedUnionpay from '../flat-rounded/unionpay.svg';
 import flatRoundedVisa from '../flat-rounded/visa.svg';
 import flatRoundedVisaElectron from '../flat-rounded/visa-electron.svg';
+import flatRoundedVisaDebit from '../flat-rounded/visa-debit.svg';
 
 import monoAlipay from '../mono/alipay.svg';
 import monoAmex from '../mono/amex.svg';
@@ -64,6 +66,7 @@ import monoPaypal from '../mono/paypal.svg';
 import monoUnionpay from '../mono/unionpay.svg';
 import monoVisa from '../mono/visa.svg';
 import monoVisaElectron from '../mono/visa-electron.svg';
+import monoVisaDebit from '../mono/visa-debit.svg';
 
 import monoOutlineAlipay from '../mono-outline/alipay.svg';
 import monoOutlineAmex from '../mono-outline/amex.svg';
@@ -84,6 +87,7 @@ import monoOutlinePaypal from '../mono-outline/paypal.svg';
 import monoOutlineUnionpay from '../mono-outline/unionpay.svg';
 import monoOutlineVisa from '../mono-outline/visa.svg';
 import monoOutlineVisaElectron from '../mono-outline/visa-electron.svg';
+import monoOutlineVisaDebit from '../mono-outline/visa-debit.svg';
 
 import logoAlipay from '../logo/alipay.svg';
 import logoAmex from '../logo/amex.svg';
@@ -126,6 +130,7 @@ import logoBorderPaypal from '../logo-border/paypal.svg';
 import logoBorderUnionpay from '../logo-border/unionpay.svg';
 import logoBorderVisa from '../logo-border/visa.svg';
 import logoBorderVisaElectron from '../logo-border/visa-electron.svg';
+import logoBorderVisaDebit from '../logo-border/visa-debit.svg';
 
 // Definitions
 // -------------------------------------------------------------------------------------------------
@@ -155,6 +160,7 @@ const availableIcons = {
     'unionpay': flatUnionpay,
     'visa': flatVisa,
     'visa-electron': flatVisaElectron,
+    'visa-debit': flatVisaDebit,
   },
   'flat-rounded': {
     'alipay': flatRoundedAlipay,
@@ -176,6 +182,7 @@ const availableIcons = {
     'unionpay': flatRoundedUnionpay,
     'visa': flatRoundedVisa,
     'visa-electron': flatRoundedVisaElectron,
+    'visa-debit': flatRoundedVisaDebit,
   },
   'mono': {
     'alipay': monoAlipay,
@@ -197,6 +204,7 @@ const availableIcons = {
     'unionpay': monoUnionpay,
     'visa': monoVisa,
     'visa-electron': monoVisaElectron,
+    'visa-debit': monoVisaDebit,
   },
   'mono-outline': {
     "alipay": monoOutlineAlipay,
@@ -218,6 +226,7 @@ const availableIcons = {
     "unionpay": monoOutlineUnionpay,
     "visa": monoOutlineVisa,
     "visa-electron": monoOutlineVisaElectron,
+    "visa-debit": monoOutlineVisaDebit,
   },
   'logo': {
     "alipay": logoAlipay,
@@ -262,6 +271,7 @@ const availableIcons = {
     "unionpay": logoBorderUnionpay,
     "visa": logoBorderVisa,
     "visa-electron": logoBorderVisaElectron,
+    "visa-debit": logoBorderVisaDebit,
   },
 };
 

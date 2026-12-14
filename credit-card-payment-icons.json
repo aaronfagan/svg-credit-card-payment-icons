@@ -149,7 +149,12 @@
   },
   {
     "name": "visa-debit",
-    "logo": "logo/visa-debit.svg"
+    "flat": "flat/visa-debit.svg",
+    "flat_rounded": "flat-rounded/visa-debit.svg",
+    "logo": "logo/visa-debit.svg",
+    "logo_border": "logo-border/visa-debit.svg",
+    "mono": "mono/visa-debit.svg",
+    "mono_outline": "mono-outline/visa-debit.svg"
   },
   {
     "name": "generic-card",

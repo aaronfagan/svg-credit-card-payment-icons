@@ -57,6 +57,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('flat').has('unionpay'));
         assert.isTrue(cc.icons('flat').has('visa'));
         assert.isTrue(cc.icons('flat').has('visa-electron'));
+        assert.isTrue(cc.icons('flat').has('visa-debit'));
       });
 
       it('should not include extra flat icons', function () {
@@ -89,6 +90,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('flat-rounded').has('unionpay'));
         assert.isTrue(cc.icons('flat-rounded').has('visa'));
         assert.isTrue(cc.icons('flat-rounded').has('visa-electron'));
+        assert.isTrue(cc.icons('flat-rounded').has('visa-debit'));
       });
 
       it('should not include extra flat-rounded icons', function () {
@@ -121,6 +123,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('mono').has('unionpay'));
         assert.isTrue(cc.icons('mono').has('visa'));
         assert.isTrue(cc.icons('mono').has('visa-electron'));
+        assert.isTrue(cc.icons('mono').has('visa-debit'));
       });
 
       it('should not include extra mono icons', function () {
@@ -153,6 +156,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('mono-outline').has('unionpay'));
         assert.isTrue(cc.icons('mono-outline').has('visa'));
         assert.isTrue(cc.icons('mono-outline').has('visa-electron'));
+        assert.isTrue(cc.icons('mono-outline').has('visa-debit'));
       });
 
       it('should not include extra mono-outline icons', function () {
@@ -219,6 +223,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('logo-border').has('unionpay'));
         assert.isTrue(cc.icons('logo-border').has('visa'));
         assert.isTrue(cc.icons('logo-border').has('visa-electron'));
+        assert.isTrue(cc.icons('logo-border').has('visa-debit'));
       });
 
       it('should not include extra logo-border icons', function () {
