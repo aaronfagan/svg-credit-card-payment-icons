@@ -71,6 +71,7 @@ describe('credit card icons', function () {
       it('should return available flat-rounded icons', function () {
         assert.isTrue(cc.icons('flat-rounded').has('alipay'));
         assert.isTrue(cc.icons('flat-rounded').has('amex'));
+        assert.isTrue(cc.icons('flat-rounded').has('carte-bleue'));
         assert.isTrue(cc.icons('flat-rounded').has('code-front'));
         assert.isTrue(cc.icons('flat-rounded').has('code'));
         assert.isTrue(cc.icons('flat-rounded').has('diners'));
@@ -101,6 +102,7 @@ describe('credit card icons', function () {
       it('should return available mono icons', function () {
         assert.isTrue(cc.icons('mono').has('alipay'));
         assert.isTrue(cc.icons('mono').has('amex'));
+        assert.isTrue(cc.icons('mono').has('carte-bleue'));
         assert.isTrue(cc.icons('mono').has('code-front'));
         assert.isTrue(cc.icons('mono').has('code'));
         assert.isTrue(cc.icons('mono').has('diners'));
@@ -131,6 +133,7 @@ describe('credit card icons', function () {
       it('should return available mono-outline icons', function () {
         assert.isTrue(cc.icons('mono-outline').has('alipay'));
         assert.isTrue(cc.icons('mono-outline').has('amex'));
+        assert.isTrue(cc.icons('mono-outline').has('carte-bleue'));
         assert.isTrue(cc.icons('mono-outline').has('code-front'));
         assert.isTrue(cc.icons('mono-outline').has('code'));
         assert.isTrue(cc.icons('mono-outline').has('diners'));
@@ -161,6 +164,7 @@ describe('credit card icons', function () {
       it('should return available logo icons', function () {
         assert.isTrue(cc.icons('logo').has('alipay'));
         assert.isTrue(cc.icons('logo').has('amex'));
+        assert.isTrue(cc.icons('logo').has('carte-bleue'));
         assert.isTrue(cc.icons('logo').has('code-front'));
         assert.isTrue(cc.icons('logo').has('code'));
         assert.isTrue(cc.icons('logo').has('diners'));
@@ -194,6 +198,7 @@ describe('credit card icons', function () {
       it('should return available logo-border icons', function () {
         assert.isTrue(cc.icons('logo-border').has('alipay'));
         assert.isTrue(cc.icons('logo-border').has('amex'));
+        assert.isTrue(cc.icons('logo-border').has('carte-bleue'));
         assert.isTrue(cc.icons('logo-border').has('code-front'));
         assert.isTrue(cc.icons('logo-border').has('code'));
         assert.isTrue(cc.icons('logo-border').has('diners'));

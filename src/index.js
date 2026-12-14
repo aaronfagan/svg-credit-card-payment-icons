@@ -26,6 +26,7 @@ import flatVisa from '../flat/visa.svg';
 
 import flatRoundedAlipay from '../flat-rounded/alipay.svg';
 import flatRoundedAmex from '../flat-rounded/amex.svg';
+import flatRoundedCarteBleue from '../flat-rounded/carte-bleue.svg';
 import flatRoundedCodeFront from '../flat-rounded/code-front.svg';
 import flatRoundedCode from '../flat-rounded/code.svg';
 import flatRoundedDiners from '../flat-rounded/diners.svg';
@@ -44,6 +45,7 @@ import flatRoundedVisa from '../flat-rounded/visa.svg';
 
 import monoAlipay from '../mono/alipay.svg';
 import monoAmex from '../mono/amex.svg';
+import monoCarteBleue from '../mono/carte-bleue.svg';
 import monoCodeFront from '../mono/code-front.svg';
 import monoCode from '../mono/code.svg';
 import monoDiners from '../mono/diners.svg';
@@ -62,6 +64,7 @@ import monoVisa from '../mono/visa.svg';
 
 import monoOutlineAlipay from '../mono-outline/alipay.svg';
 import monoOutlineAmex from '../mono-outline/amex.svg';
+import monoOutlineCarteBleue from '../mono-outline/carte-bleue.svg';
 import monoOutlineCodeFront from '../mono-outline/code-front.svg';
 import monoOutlineCode from '../mono-outline/code.svg';
 import monoOutlineDiners from '../mono-outline/diners.svg';
@@ -80,6 +83,7 @@ import monoOutlineVisa from '../mono-outline/visa.svg';
 
 import logoAlipay from '../logo/alipay.svg';
 import logoAmex from '../logo/amex.svg';
+import logoCarteBleue from '../logo/carte-bleue.svg';
 import logoCodeFront from '../logo/code-front.svg';
 import logoCode from '../logo/code.svg';
 import logoDiners from '../logo/diners.svg';
@@ -101,6 +105,7 @@ import logoVisaDebit from '../logo/visa-debit.svg';
 
 import logoBorderAlipay from '../logo-border/alipay.svg';
 import logoBorderAmex from '../logo-border/amex.svg';
+import logoBorderCarteBleue from '../logo-border/carte-bleue.svg';
 import logoBorderCodeFront from '../logo-border/code-front.svg';
 import logoBorderCode from '../logo-border/code.svg';
 import logoBorderDiners from '../logo-border/diners.svg';
@@ -148,6 +153,7 @@ const availableIcons = {
   'flat-rounded': {
     'alipay': flatRoundedAlipay,
     'amex': flatRoundedAmex,
+    'carte-bleue': flatRoundedCarteBleue,
     'code-front': flatRoundedCodeFront,
     'code': flatRoundedCode,
     'diners': flatRoundedDiners,
@@ -167,6 +173,7 @@ const availableIcons = {
   'mono': {
     'alipay': monoAlipay,
     'amex': monoAmex,
+    'carte-bleue': monoCarteBleue,
     'code-front': monoCodeFront,
     'code': monoCode,
     'diners': monoDiners,
@@ -186,6 +193,7 @@ const availableIcons = {
   'mono-outline': {
     "alipay": monoOutlineAlipay,
     "amex": monoOutlineAmex,
+    "carte-bleue": monoOutlineCarteBleue,
     "code-front": monoOutlineCodeFront,
     "code": monoOutlineCode,
     "diners": monoOutlineDiners,
@@ -205,6 +213,7 @@ const availableIcons = {
   'logo': {
     "alipay": logoAlipay,
     "amex": logoAmex,
+    "carte-bleue": logoCarteBleue,
     "code-front": logoCodeFront,
     "code": logoCode,
     "diners": logoDiners,
@@ -227,6 +236,7 @@ const availableIcons = {
   'logo-border': {
     "alipay": logoBorderAlipay,
     "amex": logoBorderAmex,
+    "carte-bleue": logoBorderCarteBleue,
     "code-front": logoBorderCodeFront,
     "code": logoBorderCode,
     "diners": logoBorderDiners,

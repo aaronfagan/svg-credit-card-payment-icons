@@ -19,7 +19,12 @@
   },
   {
     "name": "carte-bleue",
-    "flat": "flat/carte-bleue.svg"
+    "flat": "flat/carte-bleue.svg",
+    "flat_rounded": "flat-rounded/carte-bleue.svg",
+    "logo": "logo/carte-bleue.svg",
+    "logo_border": "logo-border/carte-bleue.svg",
+    "mono": "mono/carte-bleue.svg",
+    "mono_outline": "mono-outline/carte-bleue.svg"
   },
   {
     "name": "diners",
