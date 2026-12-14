@@ -94,6 +94,10 @@
     "mono_outline": "mono-outline/mastercard.svg"
   },
   {
+    "name": "mastercard-debit",
+    "logo": "logo/mastercard-debit.svg"
+  },
+  {
     "name": "mir",
     "flat": "flat/mir.svg",
     "flat_rounded": "flat-rounded/mir.svg",

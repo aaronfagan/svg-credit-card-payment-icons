@@ -91,6 +91,7 @@ import logoHiper from '../logo/hiper.svg';
 import logoJcb from '../logo/jcb.svg';
 import logoMaestro from '../logo/maestro.svg';
 import logoMastercard from '../logo/mastercard.svg';
+import logoMastercardDebit from '../logo/mastercard-debit.svg';
 import logoMir from '../logo/mir.svg';
 import logoPaypal from '../logo/paypal.svg';
 import logoUnionpay from '../logo/unionpay.svg';
@@ -215,6 +216,7 @@ const availableIcons = {
     "jcb": logoJcb,
     "maestro": logoMaestro,
     "mastercard": logoMastercard,
+    "mastercard-debit": logoMastercardDebit,
     "mir": logoMir,
     "paypal": logoPaypal,
     "unionpay": logoUnionpay,

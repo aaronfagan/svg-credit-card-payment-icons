@@ -172,6 +172,7 @@ describe('credit card icons', function () {
         assert.isTrue(cc.icons('logo').has('jcb'));
         assert.isTrue(cc.icons('logo').has('maestro'));
         assert.isTrue(cc.icons('logo').has('mastercard'));
+        assert.isTrue(cc.icons('logo').has('mastercard-debit'));
         assert.isTrue(cc.icons('logo').has('mir'));
         assert.isTrue(cc.icons('logo').has('paypal'));
         assert.isTrue(cc.icons('logo').has('unionpay'));
